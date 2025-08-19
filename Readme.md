@@ -167,7 +167,7 @@ Manage and store election results.
 ## ⚙️ Setup & Installation
 1. Clone repository:
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/shi-stack-j/Vote-System.git
    ```
 2. Configure **`application.properties`**:
    - Database (MySQL/PostgreSQL)
@@ -188,3 +188,4 @@ Manage and store election results.
 - Profile pictures stored in **Cloudinary**.
 
 ---
+
